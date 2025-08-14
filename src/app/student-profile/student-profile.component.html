@@ -1,0 +1,109 @@
+<!-- <p>student-profile works!</p> -->
+
+<h1>StudentProfile</h1>
+<p></p>
+
+
+<h2 style="color:fuchsia">Data Binding-student's information</h2>
+<p></p>
+
+<ol>
+    <!-- <li>Interpolation</li>
+    <p>dispaly the values from student name and age.</p>
+    <p>this can be done with {{soso}}</p> -->
+      <p>{{name}}</p>
+
+      <!-- property-binding -->
+    <li style="color:rgb(9, 151, 118);font-family:Verdana, Geneva, Tahoma, sans-serif"><b>Property Binding- Student  profile image</b></li>
+    <!-- <p>Used to bind values to HTML attributes or DOM properties.</p> -->
+    <!-- <p>this can be done with </p> -->
+
+    <p style="color: rgb(2, 32, 22);"><b>Student  profile image</b></p>
+     <img [src]="profilepic" alt="Student-Profile">
+     <!-- <img [src]="profilepic2" alt="User Profile"> -->
+
+     <img [src]="profilepicStu" alt="User Profile">
+
+     <!-- <img [src]="profilepicStu1" alt="FlowerGrdn1 "> -->
+
+        <img [src]="studentPic" alt="Student Profile Pic">
+
+     <!-- event-binding -->
+
+    <li style="color:rgb(9, 151, 118);font-family:Verdana, Geneva, Tahoma, sans-serif"><b>Event Binding-of sts enrollment</b></li>
+     <!-- <p>Used to capture user actions like clicking, keypresses, input, howering etc.. and run logic</p>  -->
+     <button (click)="increment()">Click Me</button> 
+     <p>Count of botton {{isEnrolled}}</p>
+
+
+    <li style="color:rgb(9, 151, 118);font-family:Verdana, Geneva, Tahoma, sans-serif"><b>Two-Way Binding- of student's name</b></li>
+    <!-- <p>Sync between bothways between input and component.</p> -->
+    <p>Implement two-way data binding to allow editing the student’s name using an input field</p>
+    <input [(ngModel)]="studentName" placeholder="Enter your name">
+    <p>You updated studentName to ;; {{studentName}}</p>
+
+</ol>
+
+
+<h2 style="color: fuchsia;">Directives- Student infos</h2>
+
+<ol>
+    <!-- <li>Structural Directive</li>
+   
+    <p>some of those are; </p> -->
+    <ul>
+        <!-- <li>*ngIf</li> -->
+        <p style="color:rgb(9, 151, 118); font-family: sans-serif;"><b> I. *ngIf: conditionally displays enrollment status </b></p>
+       
+        <div style="color: rgb(216, 26, 26); font-size: larger;" *ngIf="active">Welcome to the Enrollment Center</div>
+
+        <!-- <li>*ngFor</li> -->
+        <!-- <p>Loop through lists and render each time.</p> -->
+        <p style="color:rgb(9, 151, 118); font-family: sans-serif;"><b>II. *ngFor : to list all subjects</b></p>
+        <ol>
+            <li *ngFor="let subject of subjects">{{subject}}</li>
+        </ol>
+        <br>
+        
+        <!-- <li>*ngSwitch</li>
+        <p>Render one of many possible elements based on a condition.</p> -->
+        <!-- <p>Example</p> -->
+        <p style="color:rgb(9, 151, 118); font-family: sans-serif;"><b>III. *ngSwitch: to display a grade based on the student’s marks (e.g., A, B, C, D, or Fail).</b></p>
+
+        <div [ngSwitch]="studentMarks">
+            <p *ngSwitchCase="'A'">You got grade A</p>
+            <p *ngSwitchCase="'B'">You got grade B</p>
+            <p *ngSwitchCase="'C'">You got grade C</p>
+            <p *ngSwitchCase="'D'"> You got grade D</p>  
+            <p *ngSwitchDefault>Fail-status</p>
+        </div>
+    </ul>
+
+    <!-- <li>Attribute Directive</li> -->
+    <!-- <p>These can change the appearance or look of an element, component, or another directive.</p> -->
+
+    
+    <ul>
+        <li>[ngClass]</li>
+        <!-- <p>Conditionally apply CSS classes to an element.</p> -->
+        
+        <p [ngClass]="{'passed': pass, 'failed': !pass}">Toggle Status</p>
+        <button (click)="toggleStatus()">Change Status</button>
+
+
+
+        <li>[ngStyle]</li>
+        <!-- <p>Conditionally apply CSS styles to an element.</p> -->
+
+        <p style="color: rgb(25, 59, 29);font-weight:bolder;">Conditionally apply CSS classes to 'student-results'. </p>
+         <p>So, on the common ground, wherever the CSS word comes, that means to change or an appearance of an element.</p>
+
+         <p [ngStyle]="{color: pass ? 'rgb(240, 56, 182)' : 'teal'}">This is passed</p>
+
+         <!-- <p [ngStyle]="{color: pass ? 'fuchsia' : 'sky-blue'}">This is passed</p> -->
+
+</ul>
+</ol>
+
+
+

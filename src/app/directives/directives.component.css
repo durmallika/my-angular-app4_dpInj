@@ -1,0 +1,9 @@
+.active-status{
+    color: teal;
+    font-size: larger;
+    }
+    
+    .inactive-status{
+        color:brown;
+        font-size: larger;
+    }

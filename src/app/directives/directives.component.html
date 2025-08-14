@@ -1,0 +1,114 @@
+<!-- <p>directives works!</p> -->
+<h1 style="color: rgb(8, 80, 4);font-weight:bolder;">Directives</h1>
+<p>Directives are a powerful feature in Angular that allow you to extend HTML with custom attributes and elements. 
+    They can be used to create reusable components, manipulate the DOM, and add behavior to your application.</p>
+
+<p><u>There are three types of directives::: </u><br>
+    <p style="color: #035857;font-weight:bolder;">
+    1.Structural Directive (dom structure) <br>
+    2.Attribute Directive (appearance )  <br>
+    3.Component Directive (directive in template)   </p>    
+    
+<ol>
+    <!-- Structural Directive -->
+    <li style="color: rgb(175, 6, 147);font-weight:bolder;">Structural Directive</li>
+    <p>These can modify the DOM layout by adding or removing elements. We use * esteric-mark to signify Structural d.</p>
+    <p>some of those are:</p>
+     <ul>
+        <li>*ngIf</li>
+        <li>*ngFor</li>
+        <li>*ngSwitch</li>
+        
+        .................
+        <li>*ngIf:</li>
+        <p>conditionally displays elements</p> 
+        <p>Everything that starts with generic signs/angular brackets: r known to be termed as an element.</p>
+        <p>Example of *ngIf::</p>
+        <div style="color: green; font-size: larger;"  *ngIf = "active">Welcome to the Structural Directive</div>
+    <br>
+        <li>*ngFor:</li>
+        <P>What is the function of loop: it is to iterate the loop again and again. <br> 
+            Loop through lists and render each time.
+        </P>
+        <p>Example of *ngFor:</p>
+        <ol>
+            <li *ngFor="let fruit of fruits">{{fruit}}</li> <br> <br>
+        </ol>
+        ...........................
+        <br> 
+        <ol>
+            <li *ngFor="let cloth of clothes">{{cloth}}</li>
+        </ol>
+        <!-- HOMEWORK:: suppose, I want the index value of wach clothes, here, shirt would be[0], pant would be[1], shoes[2], t-shirt[3],
+        this is a homework for us:: -->
+         <br>
+
+        <li>*ngSwitch: </li> 
+        <P style="color: rgb(175, 57, 6);font-weight:bolder;">RENDER ONE OF MANY POSSIBLE ELEMENTS BASED ON A CONDITION.</P>
+        <p>Example of ngSwitch:</p>
+        <div [ngSwitch]="role">
+                <p *ngSwitchCase="'admin'">Welcome ADMIN</p>
+                <p *ngSwitchCase="'hr'">Welcome HR</p>
+                <p *ngSwitchCase="'employee'">Welcome Employees</p>
+                <p *ngSwitchCase="'manager'">Welcome Manager</p>
+                <p *ngSwitchCase="'Spuervisor'">Welcome Spuervisor</p>
+                <p *ngSwitchDefault>Welcome Guest</p>
+            </div>
+        <br>
+    </ul>
+
+    <!-- Attribute Directive -->
+   <li style="color: rgb(175, 6, 147);font-weight:bolder;">Attribute Directive</li> 
+     <p>To change the appearance of the element we have to use attribute directive. That is basically to change the behavior or the look of an element, we can say we have to use attribute directive.</p>
+     <p>These can change the appearance or behavior of an element, component, or another directive. In Attribute d , we have to use the [] rectangular bracket to signify it, & in order to bind the property..</p>
+     <p>Types of attribute directive: some of those are: [ngClass] & [ngStyle]</p>
+
+    <ul>
+        <!-- [ngClass] -->
+        <li>[ngClass] ::: (related to internal-CSS) </li>  ...............
+        <p>What do we mean by ngClass, by their name itself it suggest that : we change the behavior of the class.</p>
+        <p>So, basically, with the help of ngClass, we can update the class of an element dynamically, in the commented line below of class:
+                  <!--   <li "class">[ngClass]</li> </p> -->
+       In each element <, We can define a "class", & after defining it we can update it with the help of ngClass, which is an attribute d.
+        So, in order to change the internal-css dynamically, we can use class. <br>
+            <p>Example here:</p>
+
+            <!-- <p>Example here:</p>
+            <p [ngClass]="'highlighted'">Text</p>
+            <p [ngClass]="'highlighted', 'bold'">Text</p> -->
+
+            <!-- <p>Example here:</p> -->
+            <!-- <p [ngClass]="{'active': isActive, 'inactive': !isActive}">Status</p>
+            <P style="color: rgba(114, 4, 178, 0.875);font-style: italic;">In the above line, active and !inactive - these r the classes, we have to apply the CSS inside these. </P> -->
+
+            <!-- these - types of example of [ngClass] r not suitable here, so we have to create something else, -->
+        
+                <p [ngClass]="{'active-status': isactive, 'inactive-status': !isactive}">Toggle Status</p>
+                <button (click)="toggleStatus()">Change Status</button>
+
+                <!-- define the 'toggleStatus' method above / with the button -->
+
+        <br>  <br>  <br>
+         <!-- [ngStyle]> -->
+        <li>[ngStyle] ::: (related to inline-CSS)</li>  ................
+        <p>And by the ngStyle, it suggests that: we change the style in line,</p>
+        <p>But, if you want to update the inline-style dynamically, we have to use ngStyle. 
+            & to change the inline-CSS dynamically we have to use ngStyle.
+         </p>
+         <p style="color: rgb(56, 240, 87);font-weight:bolder;">Conditionally apply CSS classes to an element. </p>
+         <p>So, on the common ground, wherever the CSS word comes, that means to change or an appearance of an element.</p>
+
+         <p [ngStyle]="{color: isactive ? 'rgb(240, 56, 182)' : 'teal'}">This is the [ngStyle] styled</p>
+
+       so, here, toggleStatus has been done with the help of ngClass,  & this.style is done with the help of ngStyle.
+            
+    </ul>
+
+    <br>        
+
+
+    <!-- Component Directive -->
+
+   <li style="color: rgb(175, 6, 147);font-weight:bolder;">Component Directive</li>
+
+</ol>

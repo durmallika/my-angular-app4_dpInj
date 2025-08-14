@@ -1,0 +1,17 @@
+.passed{
+    color:rgb(5, 169, 5);
+     font-weight:bold;
+     background-color:aliceblue;
+    
+    font-size: medium;
+}
+
+.failed{
+    color:darkred;
+    font-style: italic;
+    background-color:gold;
+
+    font-size: medium;
+}
+
+/* this file is done */

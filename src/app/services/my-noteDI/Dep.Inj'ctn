@@ -1,0 +1,38 @@
+What is dependency injection?
+-Injecting the dependencies.
+
+- Declaring the object and the prperties of the class inside of any others, is called Dependency injection.
+- in angular, Dependency injection is a design, or a pattern where a class or a component get its dependencies from the external source.
+-  
+
+what is the use of dependency injection?
+
+for e.g. @NgModule is we r importing from other source, so, use of @ is termed as di.
+
+we can use thede dependencies inside the service , & then we can inject that service inside our component and then we can call whatever 
+we have defined inside our services.
+- that is: we have to define these thing only one time & then we can call it several time as we want, in any component.
+
+So, we have to define inside our service & that service we have to import it inside our component, then only we can call the terms of services inside our components.
+
+
+Service is a file in which we can define the things to get utilize the defined things again and again, we can just directly call those things to our ui part.
+
+Suppose we have to implement the endpoints/ api-endpoints, we have to define them inside our services and then we can directly call them wherever we want to call it to the component.
+
+
+Basically, for the all reusable components we gather it all in one class & we call it a service.
+& u have many services u want and we can just separate down the services as we want to use the http/url, 
+
+The main purpose of dependency injection is reusablility, 
+& for the dependency injection to achieve - we have to define a service,
+& inside the service, we have to define the things,
+        - then only it can be achievable.
+
+ And, whatever the thing that have been defined with the @injectable,  the term. that has to be known as dependency injection.
+        
+
+
+
+
+

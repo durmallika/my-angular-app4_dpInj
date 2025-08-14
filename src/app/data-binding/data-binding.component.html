@@ -1,0 +1,105 @@
+<!-- <p>data-binding works!</p> -->
+
+<h1>Data Binding</h1>
+<p>Data binding connects your component's logic (TypeScript) to the UI (HTML). It keeps your view and data in sync.</p>
+
+    <p> <b>>Data binding/Types:: </b>
+        <br>
+        Interpolation, Property Binding, Event Binding- r the 1-way binding,
+        In one way data binding we can pass the data from one way- from ts to html, 
+        
+        While, Two Way Binding; is a …
+        In this we can get the data from html or // ui to the ts/logic as well.
+          </p>
+
+
+<!-- <ul> this code group is commented
+    <p><b>UL:un-ordered list</b></p>
+    <li>Interpolation</li>
+    <li>Property Binding</li>
+    <li>Event Binding</li>
+    <li>Two-Way Binding</li>
+</ul> -->
+<ol>
+<p><b>UL:ordered list</b></p>
+    <li>Interpolation</li>
+    <li>Property Binding</li>
+    <li>Event Binding</li>
+    <li>Two-Way Binding</li>
+</ol>   
+<br>
+<ol>
+    <p><b>UL:ordered list:definations</b></p>
+    <li>Interpolation</li>
+    <p>Used to display the values from the component or ts to the template or html</p>
+    <p>this can be done with double curly barces: {{sshh}}</p>
+    <p>{{title}}</p>
+
+
+    <li>Property Binding</li>
+    <p>Used to bind values to HTML attributes or DOM properties. 
+        <br> If I need to call the example over here in the below line,, what i can use, i can use interpolation.</p>
+        {{title}} : Title: is an example of property binding.
+
+        <p>Picture of a flower-garden://example of img/src:</p>
+    <img src=""  alt="">
+      
+    <p>Example of Property Bindig</p> 
+
+        <img [src]="profilepic" alt="User Profile">
+        <!-- <img [src]="profilepic2" alt="User Profile"> -->
+
+        <br> <br>
+        <!-- <img [src]="profilepC" alt="User Profile"> -->
+
+        <img [src]="profilephoto" alt="FlowerGrdn1 ">
+
+    
+
+        <br>
+        <br>
+
+    <li><b>Event Binding</b></li>
+
+        <p>Used to 'capture user actions' like clicking, keypresses, input, hovering, download & upload etc.. and 'run the logic' on the basis of that.</p>
+
+        <p>example of Event Binding: <br>
+            'here, we r using 2-things: event-binding & as well as the interpolation, <b>this is how event-binding is done. </b>
+        <br> Usually, we ca n say, the real-time interactivity between the user & the ui (view) can be handled with the help of event-binding.
+        </p>
+        <button (click)="increment()">Click Me</button>
+        <p>Count of button {{clickcount}}</p>
+
+
+
+    <br> <br> <br>
+    <li><b>Two-Way Binding</b></li>
+        <p>As these 1.Interpolation 2.Property binding 3.Event binding  r also known as - <u>one way data binding</u>>,  <br>
+            — so, basically, these r the things which we have to pass the data from: logic to the ui, to the html or the template.
+            <br>  <br>
+            But, what if we want to get the data from the template to the logic part:::  <br>
+            First of all, we have to pass the thing from logic to the template & then we can get the things from template to the logic part.  <br>
+            // or we can say the - we can get the data from the ui.  <br>
+            That we have to get the data from the web-browser-page/ ui- that what the user entering here, we have to get it from here,  <br>
+            & 'we can do that with the help of <u><b>two-way data binding</b></u>'.
+            <br><br> 
+            So, basically we can say the ‘Sync between bothways / or between input and component.’
+        </p>
+
+        <p>Example of Two-Way Data Binding</p>
+        <input [(ngModel)]="username" placeholder="Enter your name">
+
+        <p>You updated username to :: {{username}}</p>
+
+        <br>
+        <p> But now , we want to reflect the username/malica or any name changed: from ui to logic, </p>
+        <p>here , basically, we can get the update / changed name/username: username/malica or any name changed in the ui, 
+            as soon as we enter the different user name, we can get it updated as for e.g.:: 'You updated username to :: Cecelia</p>  <br>
+
+           
+            <p>so, thus, here , we r having the interaction between/ among:: component, logic part, & the template part as well.
+                <br> <b>And that term is known as - two way data binding</b>
+            </p>
+
+
+</ol>   
